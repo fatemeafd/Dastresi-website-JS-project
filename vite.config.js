@@ -2,6 +2,6 @@ import tailwindcss from "@tailwindcss/vite";
 import { defineConfig } from "vite";
 
 export default defineConfig({
-  base: "/JS-project/",
+  base: process.env.NODE_ENV === "production" ? "/JS-project/" : "/",
   plugins: [tailwindcss()],
 });
