@@ -2,6 +2,8 @@
 
 A Persian RTL e-commerce homepage built as a learning project for **Web Design 3 (JavaScript)**. The site focuses on dynamic UI behavior, data-driven navigation, and interactive sliders with **Vanilla JavaScript**.
 
+**Live demo:** [https://fatemeafd.github.io/JS-project/](https://fatemeafd.github.io/JS-project/)
+
 ## About
 
 This project is an online store homepage inspired by the [Dastrasi](https://dastrasi.com/) e-commerce layout. It includes a hero banner, daily deals with countdown timer, category and product carousels, blog section, and a multi-level navigation menu rendered from JSON data.
@@ -80,6 +82,26 @@ The built site is output to the `dist/` folder.
 ```bash
 npm run preview
 ```
+
+## GitHub Pages Deployment
+
+This project uses **Vite** to compile Tailwind CSS before deployment. The raw `main.css` file cannot be used directly in the browser — it must be built first.
+
+On every push to `main`, GitHub Actions will:
+
+1. Install dependencies
+2. Run `npm run build`
+3. Deploy the `dist/` folder to the `gh-pages` branch
+
+### Pages settings
+
+In your GitHub repository, go to **Settings → Pages** and set:
+
+- **Source:** Deploy from a branch
+- **Branch:** `gh-pages`
+- **Folder:** `/ (root)`
+
+> If you rename the repository, update the `base` path in `vite.config.js` to match the new repo name (e.g. `base: "/your-repo-name/"`).
 
 ## Data
 
