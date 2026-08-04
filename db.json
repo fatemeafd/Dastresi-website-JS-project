@@ -1,0 +1,683 @@
+{
+  "menu": [
+    {
+      "id": 1,
+      "title": "خانه",
+      "href": "/",
+      "children": []
+    },
+    {
+      "id": 2,
+      "title": "لوازم جانبی موبایل و کامپیوتر",
+      "href": "/category/mobile-computer-accessories",
+      "children": [
+        {
+          "id": 21,
+          "title": "ماوس و کیبورد و پدموس",
+          "href": "/category/mouse-keyboard",
+          "children": []
+        },
+        {
+          "id": 22,
+          "title": "اسپیکر",
+          "href": "/category/speaker",
+          "children": []
+        },
+        {
+          "id": 23,
+          "title": "تجهیزات ذخیره سازی",
+          "href": "/category/storage",
+          "children": [
+            {
+              "id": 231,
+              "title": "فلش مموری",
+              "href": "/category/flash-memory"
+            },
+            {
+              "id": 232,
+              "title": "کارت حافظه",
+              "href": "/category/memory-card"
+            },
+            {
+              "id": 233,
+              "title": "هارد اکسترنال",
+              "href": "/category/external-hdd"
+            }
+          ]
+        },
+        {
+          "id": 24,
+          "title": "هولدر و نگهدارنده",
+          "href": "/category/holder",
+          "children": []
+        },
+        {
+          "id": 25,
+          "title": "کابل شارژ",
+          "href": "/category/charge-cable",
+          "children": [
+            {
+              "id": 251,
+              "title": "کابل شارژ میکرو یو اس بی",
+              "href": "/category/micro-usb-cable"
+            },
+            {
+              "id": 252,
+              "title": "کابل شارژ تایپ سی",
+              "href": "/category/type-c-cable"
+            },
+            {
+              "id": 253,
+              "title": "کابل شارژ لایتنینگ",
+              "href": "/category/lightning-cable"
+            },
+            {
+              "id": 254,
+              "title": "کابل شارژ دو سر تایپ سی",
+              "href": "/category/type-c-to-type-c"
+            },
+            {
+              "id": 255,
+              "title": "کابل شارژ تایپ سی به لایتنینگ",
+              "href": "/category/type-c-to-lightning"
+            },
+            {
+              "id": 256,
+              "title": "کابل شارژ سه کاره",
+              "href": "/category/3in1-cable"
+            },
+            {
+              "id": 257,
+              "title": "کابل شارژ سامسونگ",
+              "href": "/category/samsung-cable"
+            },
+            {
+              "id": 258,
+              "title": "کابل شارژ آیفون",
+              "href": "/category/iphone-cable"
+            }
+          ]
+        },
+        {
+          "id": 26,
+          "title": "آداپتور و شارژر",
+          "href": "/category/adapter-charger",
+          "children": [
+            {
+              "id": 261,
+              "title": "شارژر دیواری",
+              "href": "/category/wall-charger"
+            },
+            {
+              "id": 262,
+              "title": "شارژر وایرلس",
+              "href": "/category/wireless-charger"
+            },
+            {
+              "id": 263,
+              "title": "شارژر رومیزی",
+              "href": "/category/desktop-charger"
+            },
+            {
+              "id": 264,
+              "title": "شارژر فندکی",
+              "href": "/category/car-charger"
+            },
+            {
+              "id": 265,
+              "title": "شارژر سامسونگ",
+              "href": "/category/samsung-charger"
+            },
+            {
+              "id": 266,
+              "title": "شارژر آیفون",
+              "href": "/category/iphone-charger"
+            }
+          ]
+        },
+        {
+          "id": 27,
+          "title": "هندزفری و هدست، میکروفون",
+          "href": "/category/earphone-headset",
+          "children": [
+            {
+              "id": 271,
+              "title": "میکروفون",
+              "href": "/category/microphone"
+            },
+            {
+              "id": 272,
+              "title": "هندزفری سیم دار",
+              "href": "/category/wired-earphone"
+            },
+            {
+              "id": 273,
+              "title": "هدست سیم دار",
+              "href": "/category/wired-headset"
+            },
+            {
+              "id": 274,
+              "title": "هدفون بلوتوث",
+              "href": "/category/bluetooth-headphone"
+            },
+            {
+              "id": 275,
+              "title": "هندزفری بلوتوث دو گوش",
+              "href": "/category/tws"
+            },
+            {
+              "id": 276,
+              "title": "هندزفری بلوتوث دورگردنی",
+              "href": "/category/neckband"
+            },
+            {
+              "id": 277,
+              "title": "هندزفری بلوتوث تک گوش",
+              "href": "/category/single-earbud"
+            }
+          ]
+        },
+        {
+          "id": 28,
+          "title": "پاوربانک",
+          "href": "/category/powerbank",
+          "children": [
+            {
+              "id": 281,
+              "title": "جامپ استارتر",
+              "href": "/category/jump-starter"
+            }
+          ]
+        },
+        {
+          "id": 29,
+          "title": "دسته بازی و خنک کننده موبایل",
+          "href": "/category/gamepad-cooler",
+          "children": []
+        },
+        {
+          "id": 210,
+          "title": "انواع تبدیل برق",
+          "href": "/category/power-adapter",
+          "children": []
+        },
+        {
+          "id": 211,
+          "title": "کابل و دانگل انتقال تصویر",
+          "href": "/category/display-dongle",
+          "children": []
+        },
+        {
+          "id": 212,
+          "title": "هاب تایپ سی و یو اس بی",
+          "href": "/category/usb-hub",
+          "children": []
+        },
+        {
+          "id": 213,
+          "title": "فن خنک کننده کامپیوتر",
+          "href": "/category/pc-fan",
+          "children": []
+        },
+        {
+          "id": 214,
+          "title": "قاب و گلس",
+          "href": "/category/case-glass",
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "کابل - مبدل - رابط",
+      "href": "/category/cable-converter",
+      "children": [
+        {
+          "id": 31,
+          "title": "کابل HDMI",
+          "href": "/category/hdmi",
+          "children": []
+        },
+        {
+          "id": 32,
+          "title": "کابل پرینتر",
+          "href": "/category/printer-cable",
+          "children": []
+        },
+        {
+          "id": 33,
+          "title": "کابل هارد اکسترنال",
+          "href": "/category/hdd-cable",
+          "children": []
+        },
+        {
+          "id": 34,
+          "title": "انواع رابط و تبدیل",
+          "href": "/category/adapters",
+          "children": []
+        },
+        {
+          "id": 35,
+          "title": "کابل AUX",
+          "href": "/category/aux",
+          "children": []
+        },
+        {
+          "id": 36,
+          "title": "کابل 2 به 1 صدا",
+          "href": "/category/audio-splitter",
+          "children": []
+        },
+        {
+          "id": 37,
+          "title": "کابل اپتیکال",
+          "href": "/category/optical",
+          "children": []
+        },
+        {
+          "id": 38,
+          "title": "کابل و فیش OTG",
+          "href": "/category/otg",
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "لوازم تولید محتوا",
+      "href": "/category/content-creation",
+      "children": [
+        {
+          "id": 41,
+          "title": "میکروفون",
+          "href": "/category/content-microphone",
+          "children": []
+        },
+        {
+          "id": 42,
+          "title": "رینگ لایت و پایه",
+          "href": "/category/ring-light",
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "لوازم شبکه",
+      "href": "/category/network",
+      "children": [
+        {
+          "id": 51,
+          "title": "مودم - روتر",
+          "href": "/category/modem-router",
+          "children": []
+        },
+        {
+          "id": 52,
+          "title": "هاب شبکه",
+          "href": "/category/network-hub",
+          "children": []
+        },
+        {
+          "id": 53,
+          "title": "مودم همراه",
+          "href": "/category/portable-modem",
+          "children": []
+        },
+        {
+          "id": 54,
+          "title": "لوازم جانبی",
+          "href": "/category/network-accessories",
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "کنسول بازی و لوازم جانبی",
+      "href": "/category/gaming",
+      "children": [
+        {
+          "id": 61,
+          "title": "کیف",
+          "href": "/category/console-bag",
+          "children": []
+        },
+        {
+          "id": 62,
+          "title": "کنسول",
+          "href": "/category/console",
+          "children": []
+        },
+        {
+          "id": 63,
+          "title": "موس و کیبورد",
+          "href": "/category/gaming-mouse-keyboard",
+          "children": []
+        },
+        {
+          "id": 64,
+          "title": "دسته بازی",
+          "href": "/category/gamepad",
+          "children": []
+        },
+        {
+          "id": 65,
+          "title": "هندزفری و هدست",
+          "href": "/category/gaming-headset",
+          "children": []
+        },
+        {
+          "id": 66,
+          "title": "شارژر دسته بازی",
+          "href": "/category/gamepad-charger",
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "لوازم خانگی و شخصی",
+      "href": "/category/home-personal",
+      "children": [
+        {
+          "id": 71,
+          "title": "انواع گجت های جذاب",
+          "href": "/category/gadgets",
+          "children": []
+        },
+        {
+          "id": 72,
+          "title": "ماشین اصلاح سر و صورت",
+          "href": "/category/trimmer",
+          "children": []
+        },
+        {
+          "id": 73,
+          "title": "باتری و شارژر",
+          "href": "/category/battery-charger",
+          "children": [
+            {
+              "id": 731,
+              "title": "باتری آلکالاین",
+              "href": "/category/alkaline-battery"
+            },
+            {
+              "id": 732,
+              "title": "باتری ساده",
+              "href": "/category/regular-battery"
+            },
+            {
+              "id": 733,
+              "title": "باتری شارژی",
+              "href": "/category/rechargeable-battery"
+            },
+            {
+              "id": 734,
+              "title": "شارژر باتری",
+              "href": "/category/battery-charger-device"
+            },
+            {
+              "id": 735,
+              "title": "باتری سکه ای",
+              "href": "/category/coin-battery"
+            }
+          ]
+        },
+        {
+          "id": 74,
+          "title": "اندروید باکس و گیرنده دیجیتال",
+          "href": "/category/android-box",
+          "children": []
+        },
+        {
+          "id": 75,
+          "title": "ابزار",
+          "href": "/category/tools",
+          "children": []
+        },
+        {
+          "id": 76,
+          "title": "مچ بند و ساعت هوشمند",
+          "href": "/category/smartwatch",
+          "children": []
+        },
+        {
+          "id": 77,
+          "title": "محصولات کمبو",
+          "href": "/category/combo",
+          "children": []
+        },
+        {
+          "id": 78,
+          "title": "اف ام پلیر",
+          "href": "/category/fm-player",
+          "children": []
+        },
+        {
+          "id": 79,
+          "title": "رابط برق و USB",
+          "href": "/category/power-strip",
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "برند‌ها",
+      "href": "/brands",
+      "children": [
+        {
+          "id": 801,
+          "title": "هایلو",
+          "enTitle": "Haylou",
+          "href": "/brand/haylou",
+          "children": []
+        },
+        {
+          "id": 802,
+          "title": "دای هارد",
+          "enTitle": "Die Hard",
+          "href": "/brand/die-hard",
+          "children": []
+        },
+        {
+          "id": 803,
+          "title": "اسکال کندی",
+          "enTitle": "SkullCandy",
+          "href": "/brand/skullcandy",
+          "children": []
+        },
+        {
+          "id": 804,
+          "title": "اپل",
+          "enTitle": "Apple",
+          "href": "/brand/apple",
+          "children": []
+        },
+        {
+          "id": 805,
+          "title": "کملیون",
+          "enTitle": "Camelion",
+          "href": "/brand/camelion",
+          "children": []
+        },
+        {
+          "id": 806,
+          "title": "کلومن پلاس",
+          "enTitle": "Koluman Plus",
+          "href": "/brand/koluman-plus",
+          "children": []
+        },
+        {
+          "id": 807,
+          "title": "یسیدو",
+          "enTitle": "yesido",
+          "href": "/brand/yesido",
+          "children": []
+        },
+        {
+          "id": 808,
+          "title": "نزتک",
+          "enTitle": "Naztech",
+          "href": "/brand/naztech",
+          "children": []
+        },
+        {
+          "id": 809,
+          "title": "پرووان",
+          "enTitle": "ProOne",
+          "href": "/brand/proone",
+          "children": []
+        },
+        {
+          "id": 810,
+          "title": "ال دی نیو",
+          "enTitle": "Ldnio",
+          "href": "/brand/ldnio",
+          "children": []
+        },
+        {
+          "id": 811,
+          "title": "دوراسل",
+          "enTitle": "Duracell",
+          "href": "/brand/duracell",
+          "children": []
+        },
+        {
+          "id": 812,
+          "title": "سومو",
+          "enTitle": "Somo",
+          "href": "/brand/somo",
+          "children": []
+        },
+        {
+          "id": 813,
+          "title": "بیسوس",
+          "enTitle": "Baseus",
+          "href": "/brand/baseus",
+          "children": []
+        },
+        {
+          "id": 814,
+          "title": "بویا",
+          "enTitle": "Boya",
+          "href": "/brand/boya",
+          "children": []
+        },
+        {
+          "id": 815,
+          "title": "مک دودو",
+          "enTitle": "Mcdodo",
+          "href": "/brand/mcdodo",
+          "children": []
+        },
+        {
+          "id": 816,
+          "title": "پاورولوژی",
+          "enTitle": "Powerology",
+          "href": "/brand/powerology",
+          "children": []
+        },
+        {
+          "id": 817,
+          "title": "راوپاور",
+          "enTitle": "Ravpower",
+          "href": "/brand/ravpower",
+          "children": []
+        },
+        {
+          "id": 818,
+          "title": "آکی",
+          "enTitle": "Aukey",
+          "href": "/brand/aukey",
+          "children": []
+        },
+        {
+          "id": 819,
+          "title": "انکر",
+          "enTitle": "Anker",
+          "href": "/brand/anker",
+          "children": []
+        },
+        {
+          "id": 820,
+          "title": "آینوبن",
+          "enTitle": "inoben",
+          "href": "/brand/inoben",
+          "children": []
+        },
+        {
+          "id": 821,
+          "title": "مومکس",
+          "enTitle": "Momax",
+          "href": "/brand/momax",
+          "children": []
+        },
+        {
+          "id": 822,
+          "title": "وسترن دیجیتال",
+          "enTitle": "Western Digital",
+          "href": "/brand/western-digital",
+          "children": []
+        },
+        {
+          "id": 823,
+          "title": "شیائومی",
+          "enTitle": "Xiaomi",
+          "href": "/brand/xiaomi",
+          "children": []
+        },
+        {
+          "id": 824,
+          "title": "پاناسونیک",
+          "enTitle": "Panasonic",
+          "href": "/brand/panasonic",
+          "children": []
+        },
+        {
+          "id": 825,
+          "title": "نیکین",
+          "enTitle": "Neekin",
+          "href": "/brand/neekin",
+          "children": []
+        },
+        {
+          "id": 826,
+          "title": "پایونیر",
+          "enTitle": "pioneer",
+          "href": "/brand/pioneer",
+          "children": []
+        },
+        {
+          "id": 827,
+          "title": "جی پی",
+          "enTitle": "GP",
+          "href": "/brand/gp",
+          "children": []
+        },
+        {
+          "id": 828,
+          "title": "ای فورتک",
+          "enTitle": "A4tech",
+          "href": "/brand/a4tech",
+          "children": []
+        },
+        {
+          "id": 829,
+          "title": "وان مور",
+          "enTitle": "1more",
+          "href": "/brand/1more",
+          "children": []
+        },
+        {
+          "id": 830,
+          "title": "مکسل",
+          "enTitle": "Maxell",
+          "href": "/brand/maxell",
+          "children": []
+        }
+      ]
+    }
+  ]
+}
