@@ -2,7 +2,7 @@
 
 A Persian RTL e-commerce homepage built as a learning project for **Web Design 3 (JavaScript)**. The site focuses on dynamic UI behavior, data-driven navigation, and interactive sliders with **Vanilla JavaScript**.
 
-**Live demo:** [https://fatemeafd.github.io/JS-project/](https://fatemeafd.github.io/JS-project/)
+**Live demo:** [https://fatemeafd.github.io/Dastresi-website-JS-project/](https://fatemeafd.github.io/Dastresi-website-JS-project/)
 
 ## About
 
@@ -102,7 +102,7 @@ In your GitHub repository, go to **Settings → Pages** and set:
 Do **not** use “Deploy from a branch” / `gh-pages` — this workflow builds with Vite and deploys the `dist` artifact via Actions. If Pages points at the raw `main` branch, Tailwind CSS will not load and icons (like the cart) will appear huge.
 
 After the first successful deploy, the site is available at:
-`https://fatemeafd.github.io/JS-project/`
+`https://fatemeafd.github.io/Dastresi-website-JS-project/`
 
 > If you rename the repository, update the `base` path in `vite.config.js` to match the new repo name (e.g. `base: "/your-repo-name/"`).
 
