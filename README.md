@@ -97,9 +97,12 @@ On every push to `main`, GitHub Actions will:
 
 In your GitHub repository, go to **Settings → Pages** and set:
 
-- **Source:** Deploy from a branch
-- **Branch:** `gh-pages`
-- **Folder:** `/ (root)`
+- **Source:** GitHub Actions
+
+Do **not** use “Deploy from a branch” / `gh-pages` — this workflow builds with Vite and deploys the `dist` artifact via Actions. If Pages points at the raw `main` branch, Tailwind CSS will not load and icons (like the cart) will appear huge.
+
+After the first successful deploy, the site is available at:
+`https://fatemeafd.github.io/JS-project/`
 
 > If you rename the repository, update the `base` path in `vite.config.js` to match the new repo name (e.g. `base: "/your-repo-name/"`).
 
