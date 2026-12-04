@@ -1,0 +1,1033 @@
+<!doctype html>
+<html lang="en" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- <link rel="icon" type="image/svg+xml" href="/favicon.svg" /> -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>final-project-web3</title>
+    <script type="module" crossorigin src="/Dastresi-website-JS-project/assets/index-BdC05kVi.js"></script>
+    <link rel="stylesheet" crossorigin href="/Dastresi-website-JS-project/assets/index-CwWct_ls.css">
+  </head>
+  <body>
+    <!-- start heading -->
+    <header class="site-header">
+      <div class="site-header__inner">
+        <div class="site-header__top">
+          <a href="/" class="site-header__logo">
+            <img src="/Dastresi-website-JS-project/assets/logo-CD0j4bhY.png" alt="دسترسی" />
+          </a>
+
+          <div class="site-header__search">
+            <input type="text" placeholder="جستجو محصولات" />
+            <img
+              src="data:image/svg+xml,%3c?xml%20version='1.0'%20encoding='utf-8'?%3e%3c!--%20Uploaded%20to:%20SVG%20Repo,%20www.svgrepo.com,%20Generator:%20SVG%20Repo%20Mixer%20Tools%20--%3e%3c!DOCTYPE%20svg%20PUBLIC%20'-//W3C//DTD%20SVG%201.1//EN'%20'http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd'%3e%3csvg%20version='1.1'%20id='Layer_1'%20xmlns='http://www.w3.org/2000/svg'%20xmlns:xlink='http://www.w3.org/1999/xlink'%20width='800px'%20height='800px'%20viewBox='0%200%2032%2032'%20enable-background='new%200%200%2032%2032'%20xml:space='preserve'%3e%3cg%3e%3cpath%20fill='%23828282'%20d='M10.5,0C4.71,0,0,4.71,0,10.5S4.71,21,10.5,21c2.725,0,5.203-1.052,7.071-2.76%20c0.022,0.039,0.042,0.08,0.076,0.114l2.151,2.151c-0.18,0.304-0.282,0.648-0.282,1.011c0,0.534,0.208,1.036,0.586,1.414%20l8.485,8.485C28.964,31.792,29.466,32,30,32s1.036-0.208,1.414-0.586S32,30.534,32,30s-0.208-1.036-0.586-1.414l-8.485-8.485%20c-0.634-0.634-1.659-0.729-2.42-0.299l-2.155-2.155c-0.034-0.034-0.074-0.054-0.114-0.076C19.948,15.703,21,13.225,21,10.5%20C21,4.71,16.29,0,10.5,0z%20M22.222,20.808l8.485,8.485C30.896,29.482,31,29.733,31,30s-0.104,0.518-0.293,0.707%20c-0.379,0.377-1.035,0.377-1.414,0l-8.485-8.485c-0.188-0.189-0.293-0.44-0.293-0.707s0.104-0.518,0.293-0.707%20c0.189-0.188,0.44-0.293,0.707-0.293S22.032,20.619,22.222,20.808z%20M10.5,20C5.262,20,1,15.738,1,10.5S5.262,1,10.5,1%20S20,5.262,20,10.5S15.738,20,10.5,20z'/%3e%3cpath%20fill='%23828282'%20d='M10.5,3C6.364,3,3,6.364,3,10.5S6.364,18,10.5,18s7.5-3.364,7.5-7.5S14.636,3,10.5,3z%20M10.5,17%20C6.916,17,4,14.084,4,10.5S6.916,4,10.5,4S17,6.916,17,10.5S14.084,17,10.5,17z'/%3e%3c/g%3e%3c/svg%3e"
+              alt=""
+              class="site-header__search-icon"
+            />
+          </div>
+
+          <div class="site-header__links">
+            <a href="/club" class="site-header__link">باشگاه مشتریان</a>
+            <a href="/blog" class="site-header__link">بلاگ</a>
+            <a href="/contact" class="site-header__link">ارتباط با ما</a>
+            <a href="/about" class="site-header__link">درباره ما</a>
+          </div>
+
+          <a href="/cart" class="site-header__cart" aria-label="سبد خرید">
+            <svg
+              viewBox="0 0 24 24"
+              width="20"
+              height="20"
+              fill="none"
+              aria-hidden="true"
+            >
+              <path
+                d="M6 6h15l-1.5 9h-12L6 6Z"
+                stroke="currentColor"
+                stroke-width="1.5"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M6 6 5 3H2"
+                stroke="currentColor"
+                stroke-width="1.5"
+                stroke-linecap="round"
+              />
+              <circle cx="9" cy="19" r="1.5" fill="currentColor" />
+              <circle cx="17" cy="19" r="1.5" fill="currentColor" />
+            </svg>
+            <span class="site-header__cart-badge">0</span>
+          </a>
+
+          <a href="/login" class="site-header__login">ورود و ثبت‌نام</a>
+        </div>
+
+        <!-- start menu (render with JS) -->
+        <nav id="menu" class="site-menu"></nav>
+        <!-- end menu -->
+      </div>
+    </header>
+    <!-- end heading -->
+
+    <!-- start banner -->
+    <div class="w-full flex justify-center mt-4 lg:mt-5 mb-2">
+      <div class="w-[90%] rounded-2xl overflow-hidden shadow">
+        <div class="swiper mySwiper">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <img
+                src="/Dastresi-website-JS-project/assets/banner1-ChzPAeUX.jpg"
+                alt=""
+                class="w-full h-auto block"
+              />
+            </div>
+            <div class="swiper-slide">
+              <img
+                src="/Dastresi-website-JS-project/assets/banner2-DE2-xp7t.jpg"
+                alt=""
+                class="w-full h-auto block"
+              />
+            </div>
+            <div class="swiper-slide">
+              <img
+                src="/Dastresi-website-JS-project/assets/banner1-ChzPAeUX.jpg"
+                alt=""
+                class="w-full h-auto block"
+              />
+            </div>
+            <div class="swiper-slide">
+              <img
+                src="/Dastresi-website-JS-project/assets/banner4-C8kwz3ho.jpg"
+                alt=""
+                class="w-full h-auto block"
+              />
+            </div>
+          </div>
+          <div class="swiper-pagination"></div>
+        </div>
+      </div>
+    </div>
+    <!-- end banner -->
+
+    <!-- start daily discounts -->
+    <section class="section-wrap">
+      <div class="section-inner">
+        <div class="daily-deals">
+          <div class="daily-deals__header">
+            <h2 class="daily-deals__title">
+              <span class="daily-deals__icon" aria-hidden="true">%</span>
+              تخفیف‌های روزانه دسترسی
+            </h2>
+            <div class="daily-deals__timer" id="deal-timer" aria-live="polite">
+              00:00:00
+            </div>
+          </div>
+
+          <div class="daily-deals__grid">
+            <article class="deal-card deal-card--vertical">
+              <a href="#" class="deal-card__media">
+                <img
+                  src="/Dastresi-website-JS-project/assets/1-7FGD2v_d.jpg"
+                  alt="پاوربانک 40000 میلی آمپر گرین لاین"
+                />
+              </a>
+              <div class="deal-card__content">
+                <h3 class="deal-card__title">
+                  <a href="#"
+                    >پاوربانک 40000 میلی آمپر 65 وات گرین لاین مدل Green Lion
+                    GNHYPCO40BK</a
+                  >
+                </h3>
+                <div class="deal-card__price-row">
+                  <span class="deal-card__discount">۱,۰۰۰,۰۰۰ تومان تخفیف</span>
+                  <span class="deal-card__old">۸,۵۰۰,۰۰۰</span>
+                </div>
+                <p class="deal-card__final">۷,۵۰۰,۰۰۰ <span>تومان</span></p>
+              </div>
+            </article>
+
+            <article class="deal-card deal-card--vertical">
+              <a href="#" class="deal-card__media">
+                <img
+                  src="/Dastresi-website-JS-project/assets/2-D28ZqUsn.jpg"
+                  alt="پاور ژنراتور 800 واتی پاورولوژی"
+                />
+              </a>
+              <div class="deal-card__content">
+                <h3 class="deal-card__title">
+                  <a href="#"
+                    >پاور ژنراتور 800 واتی پاورولوژی مدل Powerology PWP800WBK</a
+                  >
+                </h3>
+                <div class="deal-card__price-row">
+                  <span class="deal-card__discount"
+                    >۱۰,۰۰۰,۰۰۰ تومان تخفیف</span
+                  >
+                  <span class="deal-card__old">۹۹,۸۰۰,۰۰۰</span>
+                </div>
+                <p class="deal-card__final">۸۹,۸۰۰,۰۰۰ <span>تومان</span></p>
+              </div>
+            </article>
+
+            <article class="deal-card deal-card--horizontal">
+              <div class="deal-card__content">
+                <h3 class="deal-card__title">
+                  <a href="#"
+                    >باتری شارژی قلمی 1.6 ولتی 1800 میلی وات ساعت گرین Green
+                    Lion GNRGBAA</a
+                  >
+                </h3>
+                <div class="deal-card__price-row">
+                  <span class="deal-card__discount">۶۶۰,۰۰۰ تومان تخفیف</span>
+                  <span class="deal-card__old">۲,۶۵۰,۰۰۰</span>
+                </div>
+                <p class="deal-card__final">۱,۹۹۰,۰۰۰ <span>تومان</span></p>
+              </div>
+              <a href="#" class="deal-card__media">
+                <img src="/Dastresi-website-JS-project/assets/3-eWczezzd.jpg" alt="باتری شارژی گرین لاین" />
+              </a>
+            </article>
+
+            <article class="deal-card deal-card--horizontal">
+              <div class="deal-card__content">
+                <h3 class="deal-card__title">
+                  <a href="#"
+                    >پاوربانک 10000 میلی آمپر 30 واتی انکر مدل Anker A1259</a
+                  >
+                </h3>
+                <div class="deal-card__price-row">
+                  <span class="deal-card__discount">۳۰۰,۰۰۰ تومان تخفیف</span>
+                  <span class="deal-card__old">۵,۷۵۰,۰۰۰</span>
+                </div>
+                <p class="deal-card__final">۵,۴۵۰,۰۰۰ <span>تومان</span></p>
+              </div>
+              <a href="#" class="deal-card__media">
+                <img src="/Dastresi-website-JS-project/assets/4-BxIODZv9.jpg" alt="پاوربانک انکر" />
+              </a>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- end daily discounts -->
+
+    <!-- start featured categories -->
+    <section class="section-wrap">
+      <div class="section-inner">
+        <h2 class="cat-section__title">دسته‌بندی‌های منتخب</h2>
+        <div class="cat-slider">
+          <div class="swiper categorySwiper">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <a href="/category/powerbank" class="cat-slide cat-slide--1">
+                  <span class="cat-slide__title">پاوربانک و لوازم</span>
+                  <img
+                    src="/Dastresi-website-JS-project/assets/1-7FGD2v_d.jpg"
+                    alt="پاوربانک و لوازم"
+                    class="cat-slide__img"
+                  />
+                </a>
+              </div>
+              <div class="swiper-slide">
+                <a
+                  href="/category/adapter-charger"
+                  class="cat-slide cat-slide--2"
+                >
+                  <span class="cat-slide__title">آداپتور و شارژر</span>
+                  <img
+                    src="/Dastresi-website-JS-project/assets/2-D28ZqUsn.jpg"
+                    alt="آداپتور و شارژر"
+                    class="cat-slide__img"
+                  />
+                </a>
+              </div>
+              <div class="swiper-slide">
+                <a href="/category/charge-cable" class="cat-slide cat-slide--3">
+                  <span class="cat-slide__title">کابل شارژ</span>
+                  <img
+                    src="/Dastresi-website-JS-project/assets/3-eWczezzd.jpg"
+                    alt="کابل شارژ"
+                    class="cat-slide__img"
+                  />
+                </a>
+              </div>
+              <div class="swiper-slide">
+                <a href="/category/gaming" class="cat-slide cat-slide--4">
+                  <span class="cat-slide__title">لوازم گیمینگ</span>
+                  <img
+                    src="/Dastresi-website-JS-project/assets/4-BxIODZv9.jpg"
+                    alt="لوازم گیمینگ"
+                    class="cat-slide__img"
+                  />
+                </a>
+              </div>
+              <div class="swiper-slide">
+                <a
+                  href="/category/battery-charger"
+                  class="cat-slide cat-slide--5"
+                >
+                  <span class="cat-slide__title">باتری</span>
+                  <img
+                    src="/Dastresi-website-JS-project/assets/5-BsbW-8VZ.jpg"
+                    alt="باتری"
+                    class="cat-slide__img"
+                  />
+                </a>
+              </div>
+              <div class="swiper-slide">
+                <a
+                  href="/category/cable-converter"
+                  class="cat-slide cat-slide--6"
+                >
+                  <span class="cat-slide__title">مبدل و رابط</span>
+                  <img
+                    src="/Dastresi-website-JS-project/assets/6-DyfSCP9v.jpg"
+                    alt="مبدل و رابط"
+                    class="cat-slide__img"
+                  />
+                </a>
+              </div>
+              <div class="swiper-slide">
+                <a
+                  href="/category/earphone-headset"
+                  class="cat-slide cat-slide--1"
+                >
+                  <span class="cat-slide__title">هندزفری و هدست</span>
+                  <img
+                    src="/Dastresi-website-JS-project/assets/7-dnDZc442.jpg"
+                    alt="هندزفری و هدست"
+                    class="cat-slide__img"
+                  />
+                </a>
+              </div>
+            </div>
+          </div>
+          <button
+            type="button"
+            class="slider-nav slider-nav--prev categorySwiper-prev"
+            aria-label="قبلی"
+          ></button>
+          <button
+            type="button"
+            class="slider-nav slider-nav--next categorySwiper-next"
+            aria-label="بعدی"
+          ></button>
+        </div>
+      </div>
+    </section>
+    <!-- end featured categories -->
+
+    <!-- start new arrivals -->
+    <section class="section-wrap">
+      <div class="section-inner">
+        <div class="new-arrivals">
+          <div class="new-arrivals__header">
+            <h2 class="new-arrivals__title">...همین الان موجود شد</h2>
+            <a href="/products" class="new-arrivals__link">
+              <span class="new-arrivals__link-icon" aria-hidden="true">‹</span>
+              مشاهده همه محصولات
+            </a>
+          </div>
+          <div class="new-arrivals__slider">
+            <div class="swiper newArrivalsSwiper">
+              <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                  <article class="product-card">
+                    <div class="product-card__image">
+                      <img src="/Dastresi-website-JS-project/assets/5-BsbW-8VZ.jpg" alt="کابل HDMI به VGA" />
+                    </div>
+                    <div class="product-card__body">
+                      <span class="product-card__category">کابل - مبدل - رابط</span>
+                      <h3 class="product-card__title">کابل HDMI به VGA مک دودو مدل Mcdodo</h3>
+                      <div class="product-card__prices">
+                        <span class="product-card__old-price">۲,۰۹۰,۰۰۰</span>
+                        <span class="product-card__price">۱,۵۹۰,۰۰۰ تومان</span>
+                      </div>
+                    </div>
+                  </article>
+                </div>
+                <div class="swiper-slide">
+                  <article class="product-card">
+                    <div class="product-card__image">
+                      <img src="/Dastresi-website-JS-project/assets/6-DyfSCP9v.jpg" alt="اسپیکر بلوتوثی انکر" />
+                    </div>
+                    <div class="product-card__body">
+                      <span class="product-card__category">اسپیکر</span>
+                      <h3 class="product-card__title">اسپیکر بلوتوثی 16 واتی Select 3 انکر</h3>
+                      <div class="product-card__prices">
+                        <span class="product-card__price">۶,۸۸۰,۰۰۰ تومان</span>
+                      </div>
+                    </div>
+                  </article>
+                </div>
+                <div class="swiper-slide">
+                  <article class="product-card">
+                    <div class="product-card__image">
+                      <img src="/Dastresi-website-JS-project/assets/7-dnDZc442.jpg" alt="چراغ خواب پروژکتوری" />
+                    </div>
+                    <div class="product-card__body">
+                      <span class="product-card__category">انواع گجت های جذاب</span>
+                      <h3 class="product-card__title">چراغ خواب پروژکتوری کهکشانی گرین لاین</h3>
+                      <div class="product-card__prices">
+                        <span class="product-card__price">۲,۵۵۰,۰۰۰ تومان</span>
+                      </div>
+                    </div>
+                  </article>
+                </div>
+                <div class="swiper-slide">
+                  <article class="product-card">
+                    <div class="product-card__image">
+                      <img src="/Dastresi-website-JS-project/assets/5-BsbW-8VZ.jpg" alt="هولدر وکیوم مک دودو" />
+                    </div>
+                    <div class="product-card__body">
+                      <span class="product-card__category">هولدر و نگهدارنده</span>
+                      <h3 class="product-card__title">هولدر وکیوم چرخش 360 درجه مک دودو</h3>
+                      <div class="product-card__prices">
+                        <span class="product-card__price">۱,۶۴۰,۰۰۰ تومان</span>
+                      </div>
+                    </div>
+                  </article>
+                </div>
+                <div class="swiper-slide">
+                  <article class="product-card">
+                    <div class="product-card__image">
+                      <img src="/Dastresi-website-JS-project/assets/6-DyfSCP9v.jpg" alt="ساعت هوشمند مک دودو" />
+                    </div>
+                    <div class="product-card__body">
+                      <span class="product-card__category">انواع گجت های جذاب</span>
+                      <h3 class="product-card__title">ساعت هوشمند مک دودو مدل Mcdodo IW</h3>
+                      <div class="product-card__prices">
+                        <span class="product-card__price">۵,۱۰۰,۰۰۰ تومان</span>
+                      </div>
+                    </div>
+                  </article>
+                </div>
+                <div class="swiper-slide">
+                  <article class="product-card">
+                    <div class="product-card__image">
+                      <img src="/Dastresi-website-JS-project/assets/7-dnDZc442.jpg" alt="جامپ استارتر" />
+                    </div>
+                    <div class="product-card__body">
+                      <span class="product-card__category">انواع گجت های جذاب</span>
+                      <h3 class="product-card__title">جامپ استارتر و پمپ باد 15200 میلی آمپر</h3>
+                      <div class="product-card__prices">
+                        <span class="product-card__price">۱۵,۵۰۰,۰۰۰ تومان</span>
+                      </div>
+                    </div>
+                  </article>
+                </div>
+                <div class="swiper-slide">
+                  <article class="product-card">
+                    <div class="product-card__image">
+                      <img src="/Dastresi-website-JS-project/assets/5-BsbW-8VZ.jpg" alt="رابط برق پرودو" />
+                      <span class="product-card__out-of-stock">ناموجود</span>
+                    </div>
+                    <div class="product-card__body">
+                      <span class="product-card__category">انواع گجت های جذاب</span>
+                      <h3 class="product-card__title">رابط برق 4 خانه 10 متری پرودو</h3>
+                      <div class="product-card__prices">
+                        <span class="product-card__price text-gray-light">ناموجود</span>
+                      </div>
+                    </div>
+                  </article>
+                </div>
+                <div class="swiper-slide">
+                  <article class="product-card">
+                    <div class="product-card__image">
+                      <img src="/Dastresi-website-JS-project/assets/6-DyfSCP9v.jpg" alt="پمپ باد گرین" />
+                    </div>
+                    <div class="product-card__body">
+                      <span class="product-card__category">انواع گجت های جذاب</span>
+                      <h3 class="product-card__title">پمپ باد گرین INFLATOR مدل Green Lion</h3>
+                      <div class="product-card__prices">
+                        <span class="product-card__old-price">۷,۵۰۰,۰۰۰</span>
+                        <span class="product-card__price">۶,۷۲۰,۰۰۰ تومان</span>
+                      </div>
+                    </div>
+                  </article>
+                </div>
+                <div class="swiper-slide">
+                  <article class="product-card">
+                    <div class="product-card__image">
+                      <img src="/Dastresi-website-JS-project/assets/7-dnDZc442.jpg" alt="شارژر رومیزی الدینیو" />
+                    </div>
+                    <div class="product-card__body">
+                      <span class="product-card__category">شارژر رومیزی</span>
+                      <h3 class="product-card__title">شارژر رومیزی 140 واتی الدینیو</h3>
+                      <div class="product-card__prices">
+                        <span class="product-card__price">۳,۷۰۰,۰۰۰ تومان</span>
+                      </div>
+                    </div>
+                  </article>
+                </div>
+                <div class="swiper-slide">
+                  <article class="product-card">
+                    <div class="product-card__image">
+                      <img src="/Dastresi-website-JS-project/assets/5-BsbW-8VZ.jpg" alt="پاوربانک 27600" />
+                    </div>
+                    <div class="product-card__body">
+                      <span class="product-card__category">پاوربانک</span>
+                      <h3 class="product-card__title">پاوربانک 27600 میلی آمپر 130 واتی</h3>
+                      <div class="product-card__prices">
+                        <span class="product-card__old-price">۱۰,۸۰۰,۰۰۰</span>
+                        <span class="product-card__price">۱۰,۶۶۰,۰۰۰ تومان</span>
+                      </div>
+                    </div>
+                  </article>
+                </div>
+              </div>
+            </div>
+            <button
+              type="button"
+              class="slider-nav slider-nav--prev newArrivalsSwiper-prev"
+              aria-label="قبلی"
+            ></button>
+            <button
+              type="button"
+              class="slider-nav slider-nav--next newArrivalsSwiper-next"
+              aria-label="بعدی"
+            ></button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- end new arrivals -->
+
+    <!-- start why choose us -->
+    <div class="section-wrap">
+      <div class="section-inner">
+        <h2 class="section-title text-center mb-6 lg:mb-10">
+          چرا دسترسی رو برای خرید انتخاب کنیم؟
+        </h2>
+        <div
+          class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 lg:gap-6"
+        >
+          <article class="feature-card">
+            <div class="feature-card__icon">💬</div>
+            <h3 class="feature-card__title">مشاوره تخصصی برای خرید محصول</h3>
+            <p class="feature-card__text">
+              برای خرید هر محصول با تیم دسترسی در ارتباط باشید تا بهترین انتخاب
+              رو انجام دهید.
+            </p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-card__icon">💰</div>
+            <h3 class="feature-card__title">قیمت مناسب با بالاترین کیفیت</h3>
+            <p class="feature-card__text">
+              گروه دسترسی در تلاش است که کالای با کیفیت را با مناسب‌ترین قیمت به
+              دست شما برساند.
+            </p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-card__icon">🚚</div>
+            <h3 class="feature-card__title">ارسال سریع</h3>
+            <p class="feature-card__text">
+              ارسال از طریق تیپاکس، پست پیشتاز و پیک موتوری (ویژه تهران) صورت
+              می‌گیرد.
+            </p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-card__icon">🏪</div>
+            <h3 class="feature-card__title">امکان خرید حضوری</h3>
+            <p class="feature-card__text">
+              مشتری گرامی جهت خرید حضوری می‌توانید به آدرس مندرج در پایین سایت
+              مراجعه نمایید.
+            </p>
+          </article>
+        </div>
+      </div>
+    </div>
+    <!-- end why choose us -->
+
+    <!-- start best sellers -->
+    <div class="section-wrap bg-surface">
+      <div class="section-inner">
+        <div class="flex flex-row justify-between items-center mb-5 lg:mb-8">
+          <h2 class="section-title">پرفروش‌ترین محصولات</h2>
+          <a href="/products" class="section-link">مشاهده همه محصولات ←</a>
+        </div>
+        <div class="best-sellers__slider">
+          <div class="swiper bestSellersSwiper">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <article class="product-card">
+                  <div class="product-card__image">
+                    <img src="/Dastresi-website-JS-project/assets/5-BsbW-8VZ.jpg" alt="شارژر دیواری راوپاور" />
+                  </div>
+                  <div class="product-card__body">
+                    <span class="product-card__category">لوازم جانبی موبایل و کامپیوتر</span>
+                    <h3 class="product-card__title">شارژر دیواری راوپاور 20 واتی گان5</h3>
+                    <div class="product-card__prices">
+                      <span class="product-card__old-price">۱,۸۵۰,۰۰۰</span>
+                      <span class="product-card__price">۱,۳۵۰,۰۰۰ تومان</span>
+                    </div>
+                  </div>
+                </article>
+              </div>
+              <div class="swiper-slide">
+                <article class="product-card">
+                  <div class="product-card__image">
+                    <img src="/Dastresi-website-JS-project/assets/6-DyfSCP9v.jpg" alt="پمپ باد گرین" />
+                  </div>
+                  <div class="product-card__body">
+                    <span class="product-card__category">انواع گجت های جذاب</span>
+                    <h3 class="product-card__title">پمپ باد گرین INFLATOR مدل Green Lion</h3>
+                    <div class="product-card__prices">
+                      <span class="product-card__old-price">۷,۵۰۰,۰۰۰</span>
+                      <span class="product-card__price">۶,۷۲۰,۰۰۰ تومان</span>
+                    </div>
+                  </div>
+                </article>
+              </div>
+              <div class="swiper-slide">
+                <article class="product-card">
+                  <div class="product-card__image">
+                    <img src="/Dastresi-website-JS-project/assets/7-dnDZc442.jpg" alt="شارژر دیواری 67 وات" />
+                  </div>
+                  <div class="product-card__body">
+                    <span class="product-card__category">شارژر دیواری</span>
+                    <h3 class="product-card__title">شارژر دیواری 67 واتی گان با کابل تایپ سی</h3>
+                    <div class="product-card__prices">
+                      <span class="product-card__old-price">۴,۵۰۰,۰۰۰</span>
+                      <span class="product-card__price">۴,۲۶۴,۰۰۰ تومان</span>
+                    </div>
+                  </div>
+                </article>
+              </div>
+              <div class="swiper-slide">
+                <article class="product-card">
+                  <div class="product-card__image">
+                    <img src="/Dastresi-website-JS-project/assets/5-BsbW-8VZ.jpg" alt="شارژر دیواری هادرون" />
+                  </div>
+                  <div class="product-card__body">
+                    <span class="product-card__category">شارژر دیواری</span>
+                    <h3 class="product-card__title">شارژر دیواری 25 وات هادرون مدل Hadoron</h3>
+                    <div class="product-card__prices">
+                      <span class="product-card__old-price">۱,۵۰۰,۰۰۰</span>
+                      <span class="product-card__price">۱,۴۷۰,۰۰۰ تومان</span>
+                    </div>
+                  </div>
+                </article>
+              </div>
+              <div class="swiper-slide">
+                <article class="product-card">
+                  <div class="product-card__image">
+                    <img src="/Dastresi-website-JS-project/assets/6-DyfSCP9v.jpg" alt="باتری نیم قلم شیائومی" />
+                  </div>
+                  <div class="product-card__body">
+                    <span class="product-card__category">باتری آلکالاین</span>
+                    <h3 class="product-card__title">باتری نیم قلم 10 تایی شیائومی</h3>
+                    <div class="product-card__prices">
+                      <span class="product-card__price">۸۹۰,۰۰۰ تومان</span>
+                    </div>
+                  </div>
+                </article>
+              </div>
+              <div class="swiper-slide">
+                <article class="product-card">
+                  <div class="product-card__image">
+                    <img src="/Dastresi-website-JS-project/assets/7-dnDZc442.jpg" alt="کیبورد بلوتوثی مافی" />
+                  </div>
+                  <div class="product-card__body">
+                    <span class="product-card__category">ماوس و کیبورد و پدموس</span>
+                    <h3 class="product-card__title">کیبورد بلوتوثی مافی مدل Mofii Phoebe</h3>
+                    <div class="product-card__prices">
+                      <span class="product-card__old-price">۳,۱۹۰,۰۰۰</span>
+                      <span class="product-card__price">۲,۹۹۰,۰۰۰ تومان</span>
+                    </div>
+                  </div>
+                </article>
+              </div>
+              <div class="swiper-slide">
+                <article class="product-card">
+                  <div class="product-card__image">
+                    <img src="/Dastresi-website-JS-project/assets/5-BsbW-8VZ.jpg" alt="هندزفری بلوتوثی پاورولوژی" />
+                  </div>
+                  <div class="product-card__body">
+                    <span class="product-card__category">هندزفری بلوتوث دو گوش</span>
+                    <h3 class="product-card__title">هندزفری بلوتوثی ورزشی القایی پاورولوژی</h3>
+                    <div class="product-card__prices">
+                      <span class="product-card__old-price">۵,۱۰۰,۰۰۰</span>
+                      <span class="product-card__price">۴,۸۰۰,۰۰۰ تومان</span>
+                    </div>
+                  </div>
+                </article>
+              </div>
+              <div class="swiper-slide">
+                <article class="product-card">
+                  <div class="product-card__image">
+                    <img src="/Dastresi-website-JS-project/assets/6-DyfSCP9v.jpg" alt="فلش مموری وریتی 64 گیگ" />
+                  </div>
+                  <div class="product-card__body">
+                    <span class="product-card__category">فلش مموری</span>
+                    <h3 class="product-card__title">فلش مموری وریتی ظرفیت 64 گیگ</h3>
+                    <div class="product-card__prices">
+                      <span class="product-card__old-price">۱,۱۰۳,۰۰۰</span>
+                      <span class="product-card__price">۹۵۰,۰۰۰ تومان</span>
+                    </div>
+                  </div>
+                </article>
+              </div>
+              <div class="swiper-slide">
+                <article class="product-card">
+                  <div class="product-card__image">
+                    <img src="/Dastresi-website-JS-project/assets/7-dnDZc442.jpg" alt="فلش مموری وریتی 16 گیگ" />
+                  </div>
+                  <div class="product-card__body">
+                    <span class="product-card__category">فلش مموری</span>
+                    <h3 class="product-card__title">فلش مموری وریتی ظرفیت 16 گیگ</h3>
+                    <div class="product-card__prices">
+                      <span class="product-card__old-price">۶۵۰,۰۰۰</span>
+                      <span class="product-card__price">۶۲۰,۰۰۰ تومان</span>
+                    </div>
+                  </div>
+                </article>
+              </div>
+              <div class="swiper-slide">
+                <article class="product-card">
+                  <div class="product-card__image">
+                    <img src="/Dastresi-website-JS-project/assets/5-BsbW-8VZ.jpg" alt="شارژر دیواری 100 وات" />
+                  </div>
+                  <div class="product-card__body">
+                    <span class="product-card__category">شارژر دیواری</span>
+                    <h3 class="product-card__title">شارژر دیواری گان 100 واتی الدینیو</h3>
+                    <div class="product-card__prices">
+                      <span class="product-card__old-price">۵,۵۰۰,۰۰۰</span>
+                      <span class="product-card__price">۴,۵۰۰,۰۰۰ تومان</span>
+                    </div>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+          <button
+            type="button"
+            class="slider-nav slider-nav--prev bestSellersSwiper-prev"
+            aria-label="قبلی"
+          ></button>
+          <button
+            type="button"
+            class="slider-nav slider-nav--next bestSellersSwiper-next"
+            aria-label="بعدی"
+          ></button>
+        </div>
+      </div>
+    </div>
+    <!-- end best sellers -->
+
+    <!-- start popular brands -->
+    <div class="section-wrap">
+      <div class="section-inner">
+        <h2 class="section-title mb-5 lg:mb-8">محبوب ترین برندها</h2>
+        <div
+          class="flex flex-row gap-3 lg:gap-4 overflow-x-auto pb-2 scrollbar-hide"
+        >
+          <a href="/brand/anker" class="brand-card">انکر</a>
+          <a href="/brand/ravpower" class="brand-card">راوپاور</a>
+          <a href="/brand/mcdodo" class="brand-card">مک دودو</a>
+          <a href="/brand/somo" class="brand-card">سومو</a>
+          <a href="/brand/camelion" class="brand-card">کملیون</a>
+          <a href="/brand/powerology" class="brand-card">پاورولوژی</a>
+          <a href="/brand/baseus" class="brand-card">بیسوس</a>
+          <a href="/brand/xiaomi" class="brand-card">شیائومی</a>
+          <a href="/brand/ldnio" class="brand-card">ال دی نیو</a>
+          <a href="/brand/aukey" class="brand-card">آکی</a>
+        </div>
+      </div>
+    </div>
+    <!-- end popular brands -->
+
+    <!-- start blog -->
+    <div class="section-wrap bg-surface">
+      <div class="section-inner">
+        <div class="flex flex-row justify-between items-center mb-5 lg:mb-8">
+          <h2 class="section-title">آخرین مقالات</h2>
+          <a href="/blog" class="section-link">ورود به بلاگ ←</a>
+        </div>
+        <div class="swiper blogSwiper blog-swiper relative px-1">
+          <div class="swiper-wrapper pb-10">
+            <div class="swiper-slide h-auto!">
+              <article class="blog-card">
+                <div class="blog-card__image">
+                  <img src="/Dastresi-website-JS-project/assets/m1-Rk-cl8GL.jpg" alt="مقایسه هندزفری لیبرتی ۵" />
+                </div>
+                <div class="blog-card__body">
+                  <h3 class="blog-card__title">
+                    مقایسه و بررسی هندزفری لیبرتی ۵ پرو و لیبرتی ۵ پرومکس انکر
+                  </h3>
+                </div>
+              </article>
+            </div>
+            <div class="swiper-slide h-auto!">
+              <article class="blog-card">
+                <div class="blog-card__image">
+                  <img src="/Dastresi-website-JS-project/assets/m2-Db2VicOz.jpg" alt="راهنمای شارژر سامسونگ" />
+                </div>
+                <div class="blog-card__body">
+                  <h3 class="blog-card__title">
+                    راهنمای انتخاب و خرید بهترین شارژر برای سامسونگ S26 Ultra
+                  </h3>
+                </div>
+              </article>
+            </div>
+            <div class="swiper-slide h-auto!">
+              <article class="blog-card">
+                <div class="blog-card__image">
+                  <img src="/Dastresi-website-JS-project/assets/m3-BON1Ufqr.jpg" alt="راهنمای شارژر فندکی" />
+                </div>
+                <div class="blog-card__body">
+                  <h3 class="blog-card__title">
+                    راهنمای خرید شارژر فندکی خودرو + ۱۰ مدل برتر
+                  </h3>
+                </div>
+              </article>
+            </div>
+            <div class="swiper-slide h-auto!">
+              <article class="blog-card">
+                <div class="blog-card__image">
+                  <img src="/Dastresi-website-JS-project/assets/m4-BpU-99fD.jpg" alt="علت شارژ نشدن پاوربانک" />
+                </div>
+                <div class="blog-card__body">
+                  <h3 class="blog-card__title">
+                    راهنمای قدم به قدم علت شارژ نشدن پاوربانک + رفع مشکل
+                  </h3>
+                </div>
+              </article>
+            </div>
+            <div class="swiper-slide h-auto!">
+              <article class="blog-card">
+                <div class="blog-card__image">
+                  <img src="/Dastresi-website-JS-project/assets/banner1-ChzPAeUX.jpg" alt="جامپ استارتر چیست" />
+                </div>
+                <div class="blog-card__body">
+                  <h3 class="blog-card__title">
+                    جامپ استارتر چیست و چطور کار می‌کنه؟
+                  </h3>
+                </div>
+              </article>
+            </div>
+          </div>
+          <div class="swiper-button-next"></div>
+          <div class="swiper-button-prev"></div>
+        </div>
+      </div>
+    </div>
+    <!-- end blog -->
+
+    <!-- start footer -->
+    <footer class="site-footer">
+      <!-- top utility bar -->
+      <div class="site-footer__top">
+        <div class="site-footer__top-inner">
+          <a href="tel:02133902646" class="site-footer__top-item">
+            <svg
+              class="site-footer__icon"
+              viewBox="0 0 24 24"
+              width="16"
+              height="16"
+              fill="none"
+              aria-hidden="true"
+            >
+              <path
+                d="M5 4h3l2 5-2.5 1.5a11 11 0 0 0 5 5L14 13l5 2v3a2 2 0 0 1-2 2A15 15 0 0 1 3 6a2 2 0 0 1 2-2Z"
+                stroke="currentColor"
+                stroke-width="1.5"
+                stroke-linejoin="round"
+              />
+            </svg>
+            <span>021-33902646</span>
+          </a>
+          <div class="site-footer__top-item">
+            <svg
+              class="site-footer__icon"
+              viewBox="0 0 24 24"
+              width="16"
+              height="16"
+              fill="none"
+              aria-hidden="true"
+            >
+              <circle
+                cx="12"
+                cy="12"
+                r="8"
+                stroke="currentColor"
+                stroke-width="1.5"
+              />
+              <path
+                d="M12 8v4l2.5 2.5"
+                stroke="currentColor"
+                stroke-width="1.5"
+                stroke-linecap="round"
+              />
+            </svg>
+            <span
+              >شنبه تا چهارشنبه از ساعت 10 صبح الی ساعت 18 — پنجشنبه‌ها از 10
+              صبح الی ساعت 16</span
+            >
+          </div>
+          <div class="site-footer__top-item">
+            <svg
+              class="site-footer__icon"
+              viewBox="0 0 24 24"
+              width="16"
+              height="16"
+              fill="none"
+              aria-hidden="true"
+            >
+              <path
+                d="M12 21s6-5.2 6-10a6 6 0 1 0-12 0c0 4.8 6 10 6 10Z"
+                stroke="currentColor"
+                stroke-width="1.5"
+              />
+              <circle
+                cx="12"
+                cy="11"
+                r="2"
+                stroke="currentColor"
+                stroke-width="1.5"
+              />
+            </svg>
+            <span
+              >تهران - میدان امام خمینی - پاساژ لباف - همکف - پلاک 3 - فروشگاه
+              بدیع</span
+            >
+          </div>
+          <button type="button" id="back-to-top" class="site-footer__top-btn">
+            <svg
+              class="site-footer__icon"
+              viewBox="0 0 24 24"
+              width="16"
+              height="16"
+              fill="none"
+              aria-hidden="true"
+            >
+              <path
+                d="M12 19V5M12 5l-5 5M12 5l5 5"
+                stroke="currentColor"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+            <span>برو بالا</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- main footer -->
+      <div class="site-footer__main">
+        <div class="site-footer__main-inner">
+          <div class="site-footer__col site-footer__col--brand">
+            <img
+              src="/Dastresi-website-JS-project/assets/logo-CD0j4bhY.png"
+              alt="دسترسی"
+              class="site-footer__logo"
+            />
+            <div class="site-footer__social">
+              <span>با ما در ارتباط باشید:</span>
+              <a
+                href="https://instagram.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="اینستاگرام"
+                class="site-footer__instagram"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  width="28"
+                  height="28"
+                  aria-hidden="true"
+                >
+                  <defs>
+                    <linearGradient
+                      id="ig-grad"
+                      x1="0%"
+                      y1="100%"
+                      x2="100%"
+                      y2="0%"
+                    >
+                      <stop offset="0%" stop-color="#feda75" />
+                      <stop offset="25%" stop-color="#fa7e1e" />
+                      <stop offset="50%" stop-color="#d62976" />
+                      <stop offset="75%" stop-color="#962fbf" />
+                      <stop offset="100%" stop-color="#4f5bd5" />
+                    </linearGradient>
+                  </defs>
+                  <rect
+                    x="3"
+                    y="3"
+                    width="18"
+                    height="18"
+                    rx="5"
+                    fill="url(#ig-grad)"
+                  />
+                  <circle
+                    cx="12"
+                    cy="12"
+                    r="4"
+                    fill="none"
+                    stroke="#fff"
+                    stroke-width="1.5"
+                  />
+                  <circle cx="17.5" cy="6.5" r="1" fill="#fff" />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="site-footer__col site-footer__col--about">
+            <h3 class="site-footer__heading">فروشگاه اینترنتی دسترسی</h3>
+            <p class="site-footer__about">
+              فروشگاه دسترسی فعالیت خود را از سال 1389 به صورت فروش فیزیکی کالا
+              در حوزه لوازم جانبی کامپیوتر و موبایل در تهران شروع کرد و از سال
+              1398 از طریق پیج اینستاگرام وارد فروش آنلاین شد و به خاطر ارائه
+              کالای اصلی و مشاوره‌های دقیق در بازه بسیار کوتاهی توانست اعتماد
+              بسیاری از مشتریانش را جلب کند و سرانجام در سال 1399 فروش از طریق
+              سایت را هم به فعالیت‌های خود اضافه کرد تا بتواند با بررسی دقیق
+              کالاها انتخاب صحیح شما را به ارمغان آورد.
+            </p>
+          </div>
+
+          <div class="site-footer__col site-footer__col--links">
+            <h3 class="site-footer__heading">دسترسی سریع</h3>
+            <ul class="site-footer__links">
+              <li><a href="/club">باشگاه مشتریان</a></li>
+              <li><a href="/faq">سوالات متداول</a></li>
+              <li><a href="/blog">بلاگ</a></li>
+              <li><a href="/policy">شرایط و قوانین</a></li>
+              <li><a href="/contact">ارتباط با ما</a></li>
+              <li><a href="/about">درباره ما</a></li>
+            </ul>
+          </div>
+
+          <div class="site-footer__col site-footer__col--trust">
+            <a
+              href="#"
+              class="site-footer__enamad"
+              aria-label="نماد اعتماد الکترونیکی"
+            >
+              <span class="site-footer__enamad-logo">e</span>
+              <span class="site-footer__enamad-text">
+                <strong>NAMAD.ir</strong>
+                <small>جهت اطمینان کلیک نمایید</small>
+              </span>
+            </a>
+            <div class="site-footer__stars" aria-hidden="true">
+              <span>★</span><span>★</span><span>★</span><span>★</span
+              ><span>★</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- copyright -->
+      <div class="site-footer__copy">
+        <p>
+          تمامی حقوق این سایت محفوظ و متعلق به فروشگاه اینترنتی دسترسی می‌باشد.
+        </p>
+      </div>
+    </footer>
+    <!-- end footer -->
+
+  </body>
+</html>
