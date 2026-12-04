@@ -95,13 +95,17 @@ On every push to `main`, GitHub Actions will:
 
 ### Pages settings
 
+On every push to `main`, GitHub Actions builds the site with Vite and publishes the `dist` folder to the `gh-pages` branch.
+
 In your GitHub repository, go to **Settings → Pages** and set:
 
-- **Source:** GitHub Actions
+- **Source:** Deploy from a branch
+- **Branch:** `gh-pages`
+- **Folder:** `/ (root)`
 
-Do **not** use “Deploy from a branch” / `gh-pages` — this workflow builds with Vite and deploys the `dist` artifact via Actions. If Pages points at the raw `main` branch, Tailwind CSS will not load and icons (like the cart) will appear huge.
+Do **not** point Pages at `main` — that serves unbuilt source files, so Tailwind CSS and images will break.
 
-After the first successful deploy, the site is available at:
+After deploy, the site is available at:
 `https://fatemeafd.github.io/Dastresi-website-JS-project/`
 
 > If you rename the repository, update the `base` path in `vite.config.js` to match the new repo name (e.g. `base: "/your-repo-name/"`).
